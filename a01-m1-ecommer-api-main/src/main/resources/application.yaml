@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: qwer
+    url: jdbc:postgresql://localhost:5432/postgres
+  application:
+    name: a01-m1-springwebmvc
